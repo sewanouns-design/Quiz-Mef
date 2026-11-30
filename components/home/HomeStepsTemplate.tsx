@@ -201,6 +201,8 @@ export default function HomeStepsTemplate({
           </div>
         </div>
 
+        <LessonSubscribeForm />
+
         <div
           className="mx-auto mt-10 max-w-md rounded-xl border px-4 py-3 text-center"
           style={{
@@ -215,8 +217,6 @@ export default function HomeStepsTemplate({
             {verse.reference}
           </p>
         </div>
-
-        <LessonSubscribeForm />
 
         <div className="mt-16 text-center">
           <p className="text-xs text-gray-400">{settings.footer_text}</p>
