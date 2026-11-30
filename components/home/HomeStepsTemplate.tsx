@@ -9,6 +9,7 @@ import LogoIcon from "@/components/LogoIcon";
 import type { TodayStats } from "./todayStats";
 import LiveActivityTicker from "./LiveActivityTicker";
 import HomeTopBar from "./HomeTopBar";
+import LessonSubscribeForm from "@/components/LessonSubscribeForm";
 
 interface Props {
   settings: SiteSettings;
@@ -214,6 +215,8 @@ export default function HomeStepsTemplate({
             {verse.reference}
           </p>
         </div>
+
+        <LessonSubscribeForm />
 
         <div className="mt-16 text-center">
           <p className="text-xs text-gray-400">{settings.footer_text}</p>
