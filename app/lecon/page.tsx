@@ -1,5 +1,6 @@
 import Link from "next/link";
 import SiteHeader from "@/components/SiteHeader";
+import LessonSubscribeForm from "@/components/LessonSubscribeForm";
 import { getSiteSettings } from "@/lib/site-settings";
 import { getLessonForDate, getLocalLessonDate } from "@/lib/daily-lesson";
 import { isAdminAuthenticated } from "@/lib/auth";
@@ -196,6 +197,8 @@ export default async function LessonPage({
                   Passer le quiz du jour maintenant <span className="ml-2" aria-hidden="true">→</span>
                 </Link>
               </div>
+
+              <LessonSubscribeForm />
             </>
           )}
         </div>
